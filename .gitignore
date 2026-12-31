@@ -1,5 +1,7 @@
 *.csv
 !data/synthetic_sales.csv
 *.xlsx
+*.csv.gz
+*.partial.gz
 .ipynb_checkpoints/
 __pycache__/
